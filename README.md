@@ -15,6 +15,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Elsha3err-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Elsha3err)
 [![Instagram](https://img.shields.io/badge/Instagram-@mallefy__-161b22?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mallefy_)
 [![Website](https://img.shields.io/badge/Website-mallefy.vercel.app-161b22?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mallefy.vercel.app)
+[![Guides](https://img.shields.io/badge/Guides-%D8%A3%D8%AF%D9%84%D8%A9%20%D9%85%D8%A7%D9%84%D9%81%D9%8A-FFD928?style=for-the-badge&logo=readthedocs&logoColor=black)](https://mallefy.vercel.app/guides/)
 
 </div>
 
