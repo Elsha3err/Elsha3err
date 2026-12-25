@@ -102,7 +102,7 @@ for (let i = 0; i < cfg.links.length; i++) await emit(`link-${i + 1}`, (th) => C
 await emit('footer', (th) => C.footer(th));
 
 /* --------------------------------------------------------------- README */
-const base = 'profile/cards';
+const base = 'https://raw.githubusercontent.com/Elsha3err/Elsha3err/main/profile/cards';
 const pic = (name, alt, width = '100%') =>
   `<picture><source media="(prefers-color-scheme: dark)" srcset="${base}/${name}-dark.svg"><img src="${base}/${name}-light.svg" alt="${esc(alt)}" width="${width}"></picture>`;
 const linked = (href, inner) => `<a href="${esc(href)}">${inner}</a>`;
