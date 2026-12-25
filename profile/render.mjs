@@ -96,7 +96,8 @@ await emit('streak', (th) => C.streak(data, th, sample));
 await emit('heatmap', (th) => C.heatmap(data.hours ? data : { ...data, hours: sampleData().hours, timezone: sampleData().timezone }, th, sample || !data.hours));
 await emit('projects-heading', (th) => C.heading('projects-heading', 'projects', 'things I built, tap a card to open the repo', th));
 for (let i = 0; i < cfg.projects.length; i++) await emit(`project-${i + 1}`, (th) => C.project(cfg.projects[i], i, th));
-await emit('snake-heading', (th) => C.heading('snake-heading', 'contribution snake', 'it eats my contribution graph, twice a day', th));
+await emit('snake-heading', (th) => C.heading('snake-heading', 'contribution snake', 'it crawls over my contribution graph, all day long', th));
+await emit('snake', (th) => C.snake(data, th, sample));
 for (let i = 0; i < cfg.links.length; i++) await emit(`link-${i + 1}`, (th) => C.link(cfg.links[i], i, th));
 await emit('footer', (th) => C.footer(th));
 
@@ -105,7 +106,6 @@ const base = 'profile/cards';
 const pic = (name, alt, width = '100%') =>
   `<picture><source media="(prefers-color-scheme: dark)" srcset="${base}/${name}-dark.svg"><img src="${base}/${name}-light.svg" alt="${esc(alt)}" width="${width}"></picture>`;
 const linked = (href, inner) => `<a href="${esc(href)}">${inner}</a>`;
-const snakeBase = `https://raw.githubusercontent.com/${cfg.username}/${cfg.username}/output`;
 
 const demos = cfg.projects.filter((p) => p.demo).map((p) => `<a href="${esc(p.demo)}">${esc(p.name)} live demo</a>`);
 demos.push(`<a href="https://github.com/${cfg.username}?tab=repositories">all repositories</a>`);
@@ -129,7 +129,7 @@ const lines = [
   `<p align="center">${demos.join(' &nbsp;·&nbsp; ')}</p>`,
   '',
   pic('snake-heading', 'Contribution snake'),
-  `<picture><source media="(prefers-color-scheme: dark)" srcset="${snakeBase}/github-contribution-grid-snake.svg"><img src="${snakeBase}/github-contribution-grid-snake-light.svg" alt="Contribution snake" width="100%"></picture>`,
+  pic('snake', 'Contribution snake: it crawls across my contribution graph'),
   '',
   [0, 3].map((s) => cfg.links.slice(s, s + 3).map((l, i) => linked(l.url, pic(`link-${s + i + 1}`, `${l.label}: ${l.sub}`, '32%'))).join('\n')).join('\n'),
   pic('footer', 'git push origin main: Everything up-to-date'),

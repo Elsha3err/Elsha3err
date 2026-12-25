@@ -18,7 +18,7 @@
 <p align="center"><a href="https://mallefy.vercel.app">Mallefy live demo</a> &nbsp;·&nbsp; <a href="https://mallefy-rec.vercel.app">Mallefy Rec live demo</a> &nbsp;·&nbsp; <a href="https://alsun-bice.vercel.app">Alsun platform live demo</a> &nbsp;·&nbsp; <a href="https://github.com/Elsha3err?tab=repositories">all repositories</a></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/snake-heading-dark.svg"><img src="profile/cards/snake-heading-light.svg" alt="Contribution snake" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Elsha3err/Elsha3err/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/Elsha3err/Elsha3err/output/github-contribution-grid-snake-light.svg" alt="Contribution snake" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/snake-dark.svg"><img src="profile/cards/snake-light.svg" alt="Contribution snake: it crawls across my contribution graph" width="100%"></picture>
 
 <a href="https://github.com/Elsha3err"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="GitHub: Elsha3err" width="32%"></picture></a>
 <a href="https://mallefy.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="Mallefy: all my apps" width="32%"></picture></a>

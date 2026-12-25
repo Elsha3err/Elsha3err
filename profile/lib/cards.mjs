@@ -332,6 +332,42 @@ export async function project(p, i, th) {
   return c.svg();
 }
 
+/* ------------------------------------------------------------------- snake */
+export async function snake(d, th, sample) {
+  const pitch = 23, cs = 21, x0 = 30, y0 = 24, cols = 53, rows = 7;
+  const days = (d.days || []).slice(-371);
+  const H = y0 + rows * pitch + 20;
+  const c = new Card('snake', 1280, H, th, { T: 24, Dmax: 1 });
+  c.alt = 'Contribution snake: an animated snake crawling across my contribution graph';
+  const max = Math.max(1, ...days.map((x) => x.count));
+  const level = (n) => (n <= 0 ? 0 : Math.min(4, Math.ceil((n / max) * 4)));
+  const first = new Date(days[0].date + 'T00:00:00Z').getUTCDay();
+  days.forEach((dy, i) => {
+    const idx = i + first;
+    const w = Math.floor(idx / 7), r = idx % 7;
+    if (w >= cols) return;
+    c.rect(x0 + w * pitch, y0 + r * pitch, cs, cs, { rx: 4, fill: th.sq[level(dy.count)] });
+  });
+  // serpentine route: down one column, up the next
+  let path = '';
+  for (let col = 0; col < cols; col++) {
+    const x = x0 + col * pitch;
+    const order = col % 2 === 0 ? [0, 1, 2, 3, 4, 5, 6] : [6, 5, 4, 3, 2, 1, 0];
+    for (const r of order) path += (path ? 'L' : 'M') + `${x},${y0 + r * pitch} `;
+  }
+  // the snake: one head plus a body that trails behind it along the same route
+  const SEG = 9, DUR = 40;
+  for (let i = SEG - 1; i >= 0; i--) {
+    const head = i === 0;
+    const begin = head ? '0s' : `-${(i * 0.108).toFixed(3)}s`;
+    const fill = head ? th.sq[4] : th.sq[3];
+    const op = head ? 1 : Math.max(0.35, 0.9 - i * 0.07).toFixed(2);
+    c.add(`<rect x="0" y="0" width="${cs}" height="${cs}" rx="4" fill="${fill}" opacity="${op}"><animateMotion path="${path}" dur="${DUR}s" begin="${begin}" repeatCount="indefinite" calcMode="linear"/></rect>`);
+  }
+  const defs = `<clipPath id="snkc"><rect x="8" y="8" width="${1280 - 16}" height="${H - 16}" rx="12"/></clipPath>`;
+  return c.svg(defs);
+}
+
 /* ------------------------------------------------------------------- links */
 export async function link(l, i, th) {
   const c = new Card(`link-${i + 1}`, 240, 100, th, { T: 12, Dmax: 1.2 });
