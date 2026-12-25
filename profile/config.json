@@ -1,0 +1,185 @@
+{
+  "username": "Elsha3err",
+  "name": "MAHMOUD",
+  "role": "Android & Web Developer",
+  "location": "Egypt",
+  "tagline": "Mallefy apps | Al-Alsun, Kafr El-Sheikh",
+  "avatar": "profile/avatar.png",
+  "avatarCrop": {
+    "left": 93,
+    "top": 135,
+    "width": 430,
+    "height": 430
+  },
+  "about": [
+    {
+      "msg": "building the Mallefy suite, one free app at a time",
+      "date": "today"
+    },
+    {
+      "msg": "shipped the Alsun platform for my faculty",
+      "date": "Dec 2026"
+    },
+    {
+      "msg": "started Mallefy: free alternatives to paid apps",
+      "date": "Nov 2026"
+    },
+    {
+      "msg": "second-year English student at Al-Alsun",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Kotlin",
+      "icon": "siKotlin"
+    },
+    {
+      "name": "Java",
+      "icon": "siOpenjdk"
+    },
+    {
+      "name": "Android",
+      "icon": "siAndroid"
+    },
+    {
+      "name": "HTML5",
+      "icon": "siHtml5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "siCss"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Vite",
+      "icon": "siVite"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs"
+    },
+    {
+      "name": "Supabase",
+      "icon": "siSupabase"
+    },
+    {
+      "name": "Vercel",
+      "icon": "siVercel"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "GitHub Actions",
+      "icon": "siGithubactions"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Mallefy",
+      "url": "https://mallefy.vercel.app",
+      "demo": "https://mallefy.vercel.app",
+      "desc": "A suite of free, offline-first Android apps: file tools, video download, transcription, OCR and focus.",
+      "lang": "Kotlin",
+      "tags": [
+        "Android",
+        "Kotlin",
+        "Offline"
+      ],
+      "linkLabel": "open site >"
+    },
+    {
+      "name": "Mallefy Rec",
+      "url": "https://mallefy-rec.vercel.app",
+      "demo": "https://mallefy-rec.vercel.app",
+      "desc": "Call recorder for normal, WhatsApp, Telegram, Messenger and Instagram calls on Android.",
+      "lang": "Kotlin",
+      "tags": [
+        "Android",
+        "Kotlin"
+      ],
+      "linkLabel": "open site >"
+    },
+    {
+      "name": "Alsun platform",
+      "url": "https://alsun-bice.vercel.app",
+      "demo": "https://alsun-bice.vercel.app",
+      "desc": "A student and faculty platform for Al-Alsun: portals, library, exams and certificates, on Supabase.",
+      "lang": "TypeScript",
+      "tags": [
+        "React",
+        "Supabase",
+        "Vercel"
+      ],
+      "linkLabel": "open site >"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://mahmoud-elsaeed.vercel.app",
+      "desc": "My services portfolio: Android apps, websites, motion video, Word and Excel, with real samples.",
+      "lang": "Web",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "linkLabel": "open site >"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sub": "Elsha3err",
+      "url": "https://github.com/Elsha3err",
+      "icon": "siGithub"
+    },
+    {
+      "label": "Mallefy",
+      "sub": "all my apps",
+      "url": "https://mallefy.vercel.app",
+      "icon": "siAndroid"
+    },
+    {
+      "label": "Instagram",
+      "sub": "@mallefy_",
+      "url": "https://instagram.com/mallefy_",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "Email",
+      "sub": "say hello",
+      "url": "mailto:mahmouden5t@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "WhatsApp",
+      "sub": "chat with me",
+      "url": "https://wa.me/201029843662",
+      "icon": "siWhatsapp"
+    },
+    {
+      "label": "Portfolio",
+      "sub": "my work",
+      "url": "https://mahmoud-elsaeed.vercel.app",
+      "icon": "siGooglechrome"
+    }
+  ],
+  "timezone": "Africa/Cairo"
+}
