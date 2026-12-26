@@ -368,6 +368,17 @@ export async function snake(d, th, sample) {
   return c.svg(defs);
 }
 
+/* ------------------------------------------------------------------- demos */
+export async function demo(d, i, th) {
+  const c = new Card(`demo-${i + 1}`, 630, 76, th, { T: 12, Dmax: 1.4 });
+  c.alt = `${d.label}: ${d.sub}`;
+  c.rect(24, 22, 12, 12, { rx: 3, fill: th.accent, kind: 'pop', d: 0.1 + i * 0.08 });
+  c.text(48, 34, d.label, { size: 20, weight: 700, kind: 'fade', d: 0.25 + i * 0.08 });
+  c.text(48, 56, d.sub, { size: 13, fill: th.muted, kind: 'fade', d: 0.4 + i * 0.08 });
+  c.text(606, 42, 'open >', { size: 14, weight: 700, fill: th.accent, anchor: 'end', kind: 'fade', d: 0.55 + i * 0.08 });
+  return c.svg();
+}
+
 /* ------------------------------------------------------------------- links */
 export async function link(l, i, th) {
   const c = new Card(`link-${i + 1}`, 240, 100, th, { T: 12, Dmax: 1.2 });
