@@ -107,7 +107,7 @@
     },
     {
       "name": "Mallefy Rec",
-      "url": "https://mallefy-rec.vercel.app",
+      "url": "https://mallefy.vercel.app/apps/mallefy-rec.html",
       "demo": "https://mallefy.vercel.app/apps/mallefy-rec.html",
       "desc": "Call recorder for normal, WhatsApp, Telegram, Messenger and Instagram calls on Android.",
       "lang": "Kotlin",
